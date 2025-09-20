@@ -1,0 +1,14 @@
+D:\Test\giatrilonnhat\giatrilonnhat\bin\Debug\net8.0\giatrilonnhat.exe
+D:\Test\giatrilonnhat\giatrilonnhat\bin\Debug\net8.0\giatrilonnhat.deps.json
+D:\Test\giatrilonnhat\giatrilonnhat\bin\Debug\net8.0\giatrilonnhat.runtimeconfig.json
+D:\Test\giatrilonnhat\giatrilonnhat\bin\Debug\net8.0\giatrilonnhat.dll
+D:\Test\giatrilonnhat\giatrilonnhat\bin\Debug\net8.0\giatrilonnhat.pdb
+D:\Test\giatrilonnhat\giatrilonnhat\obj\Debug\net8.0\giatrilonnhat.GeneratedMSBuildEditorConfig.editorconfig
+D:\Test\giatrilonnhat\giatrilonnhat\obj\Debug\net8.0\giatrilonnhat.AssemblyInfoInputs.cache
+D:\Test\giatrilonnhat\giatrilonnhat\obj\Debug\net8.0\giatrilonnhat.AssemblyInfo.cs
+D:\Test\giatrilonnhat\giatrilonnhat\obj\Debug\net8.0\giatrilonnhat.csproj.CoreCompileInputs.cache
+D:\Test\giatrilonnhat\giatrilonnhat\obj\Debug\net8.0\giatrilonnhat.dll
+D:\Test\giatrilonnhat\giatrilonnhat\obj\Debug\net8.0\refint\giatrilonnhat.dll
+D:\Test\giatrilonnhat\giatrilonnhat\obj\Debug\net8.0\giatrilonnhat.pdb
+D:\Test\giatrilonnhat\giatrilonnhat\obj\Debug\net8.0\giatrilonnhat.genruntimeconfig.cache
+D:\Test\giatrilonnhat\giatrilonnhat\obj\Debug\net8.0\ref\giatrilonnhat.dll
